@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+# made again by the scripts in source/
+source/models/*.png
+source/models/rider.pkl
+source/models/cow.pkl
+source/models/makehuman/targets/
+source/textures/sky2
+source/audio/*.wav
+source/audio/sfx.json
