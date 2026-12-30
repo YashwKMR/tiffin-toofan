@@ -2,13 +2,22 @@
 
 A 3D cycling game for phones. You are a Mumbai dabbawala with ten tiffins, riding from Dadar to Nariman Point before one o'clock. Dodge taxis, buses, cars, cows and app riders, wipe paan off the screen, and drink cutting chai for a burst of speed.
 
-| Start | Crawford Market | A delivery | Chai break |
-|---|---|---|---|
-| ![Title screen with the rider and three instructions](screenshots/title.jpg) | ![Riding towards the yellow Crawford Market board](screenshots/crawford-market.jpg) | ![Riding through a marigold gate as an app rider pulls alongside](screenshots/delivery.jpg) | ![Close-up of the rider drinking cutting chai](screenshots/cutting-chai.jpg) |
-
-| Paan on the lens | Toofan speed | Marine Drive | The result |
-|---|---|---|---|
-| ![A red paan splat covering most of the screen](screenshots/paan.jpg) | ![A bus knocked into the air during a chai boost](screenshots/toofan.jpg) | ![Palms and the sea on Marine Drive](screenshots/marine-drive.jpg) | ![Result screen: 9 tiffins hot, 1 went hungry, 630 rupees](screenshots/result.jpg) |
+<table>
+<tr><th width="25%">Start</th><th width="25%">Crawford Market</th><th width="25%">A delivery</th><th width="25%">Chai break</th></tr>
+<tr>
+<td><img src="screenshots/title.jpg" alt="Title screen with the rider and three instructions"></td>
+<td><img src="screenshots/crawford-market.jpg" alt="Riding towards the yellow Crawford Market board"></td>
+<td><img src="screenshots/delivery.jpg" alt="Riding through a marigold gate as an app rider pulls alongside"></td>
+<td><img src="screenshots/cutting-chai.jpg" alt="Close-up of the rider drinking cutting chai"></td>
+</tr>
+<tr><th width="25%">Paan on the lens</th><th width="25%">Toofan speed</th><th width="25%">Marine Drive</th><th width="25%">The result</th></tr>
+<tr>
+<td><img src="screenshots/paan.jpg" alt="A red paan splat covering most of the screen"></td>
+<td><img src="screenshots/toofan.jpg" alt="A bus knocked into the air during a chai boost"></td>
+<td><img src="screenshots/marine-drive.jpg" alt="Palms and the sea on Marine Drive"></td>
+<td><img src="screenshots/result.jpg" alt="Result screen: 9 tiffins hot, 1 went hungry, 630 rupees"></td>
+</tr>
+</table>
 
 ## Play
 
